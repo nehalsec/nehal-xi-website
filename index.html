@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nehal XI - AI Solutions</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1A202C; /* Dark background */
+            color: #F7FAFC; /* Light text */
+        }
+        .text-primary-red {
+            color: #E53E3E; /* A vibrant red */
+        }
+        .bg-primary-red {
+            background-color: #E53E3E;
+        }
+
+        /* Styles for the new hero section background with filter */
+        .hero-bg {
+            position: relative;
+            background-color: #1A202C;
+            z-index: 0;
+        }
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* Using a new, persistent placeholder image */
+            background-image: url('https://placehold.co/1920x1080/0d0d0d/8c0000?text=AI+Circuits');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.3; /* Adjust opacity to control visibility */
+            /* CSS filters to change color to red and white */
+            filter: hue-rotate(180deg) saturate(2) brightness(1.2);
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="bg-black bg-opacity-50 backdrop-blur-sm fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Left-aligned brand name -->
+            <a href="#" class="text-2xl font-bold text-white tracking-widest">
+                <span class="text-primary-red">Nehal</span> <span class="text-white">XI</span>
+            </a>
+            <!-- Right-aligned navigation without the logo -->
+            <div class="hidden md:flex items-center space-x-6 lg:space-x-10 text-white font-semibold">
+                <a href="#home" class="hover:text-primary-red transition-colors duration-300">Home</a>
+                <a href="#solutions" class="hover:text-primary-red transition-colors duration-300">Solutions</a>
+                <a href="#about" class="hover:text-primary-red transition-colors duration-300">About Us</a>
+                <a href="#ai-insights" class="hover:text-primary-red transition-colors duration-300">AI Insights</a>
+                <a href="#contact" class="hover:text-primary-red transition-colors duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-black py-4">
+            <a href="#home" class="block px-4 py-2 text-white hover:text-primary-red border-t border-gray-700">Home</a>
+            <a href="#solutions" class="block px-4 py-2 text-white hover:text-primary-red border-t border-gray-700">Solutions</a>
+            <a href="#about" class="block px-4 py-2 text-white hover:text-primary-red border-t border-gray-700">About Us</a>
+            <a href="#ai-insights" class="block px-4 py-2 text-white hover:text-primary-red border-t border-gray-700">AI Insights</a>
+            <a href="#contact" class="block px-4 py-2 text-white hover:text-primary-red border-t border-gray-700">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section id="home" class="relative bg-gray-900 h-screen flex items-center justify-center text-center px-4 hero-bg">
+            
+            <div class="bg-black bg-opacity-70 p-8 md:p-12 rounded-2xl max-w-4xl mx-auto border-4 border-primary-red shadow-lg z-10">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-4">
+                    Pioneering the Future with <br><span class="text-primary-red">Intelligent AI Solutions</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                    We deliver cutting-edge artificial intelligence solutions to transform your business and drive innovation.
+                </p>
+                <a href="#solutions" class="inline-block bg-primary-red text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-red-700 transition-all duration-300 transform hover:scale-105 shadow-xl">
+                    Explore Our Solutions
+                </a>
+            </div>
+        </section>
+
+        <!-- Solutions Section -->
+        <section id="solutions" class="py-16 bg-gray-900">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-white mb-12">Our Core Solutions</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Solution Card 1 -->
+                    <div class="bg-gray-800 rounded-2xl p-6 border-2 border-primary-red transform transition-transform duration-300 hover:scale-105 hover:shadow-2xl">
+                        <div class="flex items-center justify-center w-16 h-16 bg-primary-red rounded-full mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Machine Learning</h3>
+                        <p class="text-gray-400">
+                            Custom machine learning models to solve complex business problems, from predictive analytics to data classification.
+                        </p>
+                    </div>
+                    <!-- Solution Card 2 -->
+                    <div class="bg-gray-800 rounded-2xl p-6 border-2 border-primary-red transform transition-transform duration-300 hover:scale-105 hover:shadow-2xl">
+                        <div class="flex items-center justify-center w-16 h-16 bg-primary-red rounded-full mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="9" y1="3" x2="9" y2="21"></line>
+                                <line x1="15" y1="3" x2="15" y2="21"></line>
+                                <line x1="3" y1="9" x2="21" y2="9"></line>
+                                <line x1="3" y1="15" x2="21" y2="15"></line>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Natural Language Processing</h3>
+                        <p class="text-gray-400">
+                            Tools for understanding, analyzing, and generating human language, including chatbots and sentiment analysis.
+                        </p>
+                    </div>
+                    <!-- Solution Card 3 -->
+                    <div class="bg-gray-800 rounded-2xl p-6 border-2 border-primary-red transform transition-transform duration-300 hover:scale-105 hover:shadow-2xl">
+                        <div class="flex items-center justify-center w-16 h-16 bg-primary-red rounded-full mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Computer Vision</h3>
+                        <p class="text-gray-400">
+                            Advanced vision systems for image recognition, object detection, and video analysis to automate visual tasks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-16 bg-gray-800">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-white mb-8">About Nehal XI</h2>
+                <div class="max-w-3xl mx-auto text-center text-gray-300 text-lg leading-relaxed">
+                    <p class="mb-4">
+                        Nehal XI was founded with a singular mission: to democratize artificial intelligence. We believe that AI's potential should be accessible to all businesses, regardless of size. Our team of expert data scientists and engineers is dedicated to building robust, scalable, and ethical AI solutions that solve real-world problems.
+                    </p>
+                    <p>
+                        We partner with our clients to understand their unique challenges, crafting bespoke AI strategies that deliver measurable results and a competitive edge in a rapidly evolving digital landscape.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Insights Section -->
+        <section id="ai-insights" class="py-16 bg-gray-900">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-white mb-8">✨ Get AI-Powered Insights ✨</h2>
+                <div class="max-w-3xl mx-auto p-6 md:p-8 bg-gray-800 rounded-2xl shadow-xl">
+                    <p class="text-center text-gray-300 mb-6">
+                        Describe a business challenge or ask a question, and our AI will provide a professional, data-driven perspective.
+                    </p>
+                    <div class="space-y-4">
+                        <textarea id="ai-prompt" name="ai-prompt" rows="6" placeholder="Example: 'How can AI help my retail business improve customer retention?'" class="w-full bg-gray-700 text-white p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-red transition-colors duration-200"></textarea>
+                        <button id="ai-insights-button" class="w-full bg-primary-red text-white font-bold py-3 rounded-full text-lg hover:bg-red-700 transition-colors duration-300 flex items-center justify-center">
+                            Get AI Insight ✨
+                        </button>
+                        <div id="ai-insights-loading" class="hidden text-center text-sm font-semibold text-gray-400 mt-4">
+                            Generating insights...
+                        </div>
+                        <div id="ai-insights-response" class="mt-6 p-4 bg-gray-700 rounded-lg text-gray-300 leading-relaxed whitespace-pre-wrap">
+                            <!-- AI response will be displayed here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 bg-gray-900">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-white mb-8">Get in Touch</h2>
+                <div class="max-w-2xl mx-auto p-6 md:p-8 bg-gray-800 rounded-2xl shadow-xl">
+                    <p class="text-center text-gray-300 mb-6">
+                        Ready to transform your business with AI? Contact us today to discuss your project.
+                    </p>
+                    <!-- Updated form with action for Formspree and a status div -->
+                    <form id="contact-form" action="https://formspree.io/f/xpwlbzpy" method="POST" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-semibold text-gray-200 mb-1">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" class="w-full bg-gray-700 text-white p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-red transition-colors duration-200" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-gray-200 mb-1">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" class="w-full bg-gray-700 text-white p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-red transition-colors duration-200" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-semibold text-gray-200 mb-1">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="How can we help?" class="w-full bg-gray-700 text-white p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-red transition-colors duration-200" required></textarea>
+                        </div>
+                        <!-- Status message div -->
+                        <div id="status" class="text-center text-sm font-semibold mt-4"></div>
+                        <button type="submit" class="w-full bg-primary-red text-white font-bold py-3 rounded-full text-lg hover:bg-red-700 transition-colors duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8">
+        <div class="container mx-auto px-4 text-center text-gray-400">
+            <p>&copy; 2024 Nehal XI. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for form submission, mobile menu, and AI Insights -->
+    <script>
+        // --- Form Submission Logic ---
+        const form = document.getElementById('contact-form');
+        const status = document.getElementById('status');
+
+        form.addEventListener('submit', async function(event) {
+            // Prevent the default form submission that reloads the page
+            event.preventDefault();
+
+            // Display a temporary loading message
+            status.textContent = 'Sending...';
+            status.className = 'text-center text-sm font-semibold text-gray-400';
+
+            const formData = new FormData(form);
+
+            try {
+                // Submit the form data to Formspree
+                // NOTE: The Formspree ID has been updated to the one you provided.
+                const response = await fetch(form.action, {
+                    method: form.method,
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    // Success message
+                    status.textContent = 'Thank you for your message! We will get back to you shortly.';
+                    status.className = 'text-center text-sm font-semibold text-green-400';
+                    form.reset(); // Clear the form fields
+                } else {
+                    // Error message
+                    const data = await response.json();
+                    if (Object.hasOwn(data, 'errors')) {
+                        // Display the first error returned by Formspree
+                        status.textContent = data.errors.map(error => error.message).join(", ");
+                    } else {
+                        status.textContent = 'Oops! There was a problem submitting your form.';
+                    }
+                    status.className = 'text-center text-sm font-semibold text-red-500';
+                }
+            } catch (error) {
+                // Catch any network errors
+                console.error('Error:', error);
+                status.textContent = 'Oops! A network error occurred. Please try again.';
+                status.className = 'text-center text-sm font-semibold text-red-500';
+            }
+        });
+
+        // --- Mobile Menu Toggle Logic ---
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // --- AI Insights Logic (Gemini API Integration) ---
+        const aiPromptTextarea = document.getElementById('ai-prompt');
+        const aiInsightsButton = document.getElementById('ai-insights-button');
+        const aiInsightsLoading = document.getElementById('ai-insights-loading');
+        const aiInsightsResponse = document.getElementById('ai-insights-response');
+
+        aiInsightsButton.addEventListener('click', async () => {
+            const prompt = aiPromptTextarea.value.trim();
+
+            if (!prompt) {
+                aiInsightsResponse.textContent = 'Please enter a business challenge or question.';
+                aiInsightsResponse.style.color = '#F56565';
+                return;
+            }
+
+            // Show loading state and clear previous response
+            aiInsightsButton.disabled = true;
+            aiInsightsButton.textContent = 'Generating...';
+            aiInsightsLoading.classList.remove('hidden');
+            aiInsightsResponse.textContent = '';
+
+            try {
+                // Prepare the payload for the Gemini API call
+                let chatHistory = [];
+                chatHistory.push({ role: "user", parts: [{ text: `Act as a professional AI solutions consultant for a company named Nehal XI. Given the following prompt, provide a concise, expert-level response that outlines potential AI solutions and their benefits: "${prompt}"` }] });
+                const payload = { contents: chatHistory };
+                
+                // IMPORTANT: This API key is a placeholder. To make this work on your published site,
+                // you must replace the empty string below with your actual Gemini API key.
+                // The API key is a long string of letters and numbers, not a full cURL command.
+                // You can get one from https://ai.google.dev/
+                const apiKey = ""; 
+
+                // Updated API URL to use the gemini-2.0-flash model
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent`;
+
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        // The API key is now passed in the 'X-goog-api-key' header
+                        'X-goog-api-key': apiKey 
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`API error: ${response.status} ${response.statusText}`);
+                }
+
+                const result = await response.json();
+
+                if (result.candidates && result.candidates.length > 0 &&
+                    result.candidates[0].content && result.candidates[0].content.parts &&
+                    result.candidates[0].content.parts.length > 0) {
+                    const text = result.candidates[0].content.parts[0].text;
+                    aiInsightsResponse.textContent = text;
+                    aiInsightsResponse.style.color = '#CBD5E0';
+                } else {
+                    aiInsightsResponse.textContent = 'Sorry, I couldn\'t generate an insight for that. Please try a different query.';
+                    aiInsightsResponse.style.color = '#F56565';
+                }
+
+            } catch (error) {
+                console.error('Gemini API Error:', error);
+                aiInsightsResponse.textContent = 'An error occurred while generating the insight. Please check the console for details.';
+                aiInsightsResponse.style.color = '#F56565';
+            } finally {
+                // Reset button and hide loading state
+                aiInsightsButton.disabled = false;
+                aiInsightsButton.textContent = 'Get AI Insight ✨';
+                aiInsightsLoading.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
